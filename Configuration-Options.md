@@ -1,0 +1,139 @@
+Table of contents:
+- [Always On](#always-on)
+- [Colored Preview Window](#colored-preview-window)
+- [Enable Preview](#enable-preview)
+- [Lock Preview Window](#lock-preview-window)
+- [Loot Table Info Type](#loot-table-info-type)
+- [Maximum Row Size](#maximum-row-size)
+- [Swap Modes](#swap-modes)
+- [Tooltip Type](#tooltip-type)
+- [Compact Preview NBT](#compact-preview-nbt)
+***
+
+## Enable Preview
+> ### Overview
+> __Type__: `boolean`  
+> __Default Value__: `true`  
+> __JSON Name__: `main.enablePreview`  
+> __Added In__: `1.0.0`  
+>
+> ### Description
+> Controls the display of the preview window if a container is hovered.
+> If `false`, disables the preview window feature.
+***
+
+## Lock Preview Window
+> ### Overview
+> __Type__: `boolean`  
+> __Default Value__: `false`  
+> __JSON Name__: `main.lockPreview`  
+> __Added In__: `1.0.0`
+>
+> ### Description
+> Locks the preview window above the tooltip.
+> When locked, the window will not adapt when out of screen.
+***
+
+## Swap Modes
+> ### Overview
+> __Type__: `boolean`  
+> __Default Value__: `false`  
+> __JSON Name__: `main.swapModes`  
+> __Added In__: `1.0.0`
+>
+> ### Description
+> Swaps the preview modes.
+> If `true` pressing `shift` will display the full preview window instead of compact mode.
+***
+
+## Always On
+> ### Overview
+> __Type__: `boolean`  
+> __Default Value__: `false`  
+> __JSON Name__: `main.alwaysOn`  
+> __Added In__: `1.2.0`
+>
+> ### Description
+> If `true`, the preview window is always displayed when hovering a container
+> regardless of the `shift` key being pressed.
+***
+
+## Tooltip Type
+> ### Overview
+> __Type__: `enum`  
+> __Default Value__: `Modded`   
+> __JSON Name__: `main.tooltipType`  
+> __Added In__: `1.0.0`
+>
+> ### Description
+> Controls the type of information to be added in the tooltip of containers.
+> 
+> ### Values
+> Value | JSON Value | Description
+> -|-|-
+> Modded (_default_) | `"MODDED"` | Adds text if container is empty
+> Vanilla | `"VANILLA"` | If the container is a shulker box, shows the first 5 stacks contained
+> None | `"NONE"` | No info about the contents is added
+***
+
+## Compact Preview NBT
+> ### Overview
+> __Type__: `enum`  
+> __Default Value__: `Separate Items`  
+> __JSON Name__: `main.compactPreviewTagBehavior`  
+> __Added In__: `1.3.0`
+>
+> ### Description
+> Controls how item stacks that share the same ID but have different NBT data should be represented in the compact preview mode.
+>
+> ### Values
+> Value | JSON Value | Description
+> -|-|-
+> Separate Items (_default_) | `"SEPARATE"` | Stacks with different NBT are separated
+> Ignore | `"IGNORE"` | Always groups stacks with the same ID together
+> First Item | `"FIRST_ITEM"` | Stacks with the same ID are grouped together and displayed as having the NBT data of the first stack.
+***
+
+## Loot Table Info Type
+> ### Overview
+> __Type__: `enum`  
+> __Default Value__: `Hide`  
+> __JSON Name__: `main.lootTableInfoType`  
+> __Added In__: `1.4.0`
+>
+> ### Description
+> Controls information about the hovered container's loot table in its tooltip.
+>
+> ### Values
+> Value | JSON Value | Description
+> -|-|-
+> Hide (_default_) | `"HIDE"` | No info about the loot table is added
+> Simple | `"SIMPLE"` | Displays whether the stack uses a loot table
+> Advanced | `"ADVANCED"` | Shows the loot table used by the container
+***
+
+## Colored Preview Window
+> ### Overview
+> __Type__: `boolean`  
+> __Default Value__: `true`
+> __JSON Name__: `main.coloredPreview`
+> __Added In__: `1.4.2`
+>
+> ### Description
+> Controls whether the preview window should be colored.  
+> if `false`, the preview window will always be the same.
+***
+
+## Maximum Row Size
+> ### Overview
+> __Type__: `integer`  
+> __Default Value__: `9`  
+> __JSON Name__: `main.defaultMaxRowSize`
+> __Added In__ `1.4.4`
+>
+> ### Description
+> The maximum number of item stacks in a row.  
+> May not affect modded containers.
+>
+> ## Values
+> Any integer greater than zero.
