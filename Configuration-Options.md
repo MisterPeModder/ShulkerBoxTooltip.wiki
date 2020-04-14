@@ -1,13 +1,20 @@
-Table of contents:
+## Table of contents:
+Main:
 - [Always On](#always-on)
 - [Colored Preview Window](#colored-preview-window)
+- [Compact Preview NBT](#compact-preview-nbt)
 - [Enable Preview](#enable-preview)
 - [Lock Preview Window](#lock-preview-window)
 - [Loot Table Info Type](#loot-table-info-type)
 - [Maximum Row Size](#maximum-row-size)
+- [Show Key Hints](#show-key-hints)
 - [Swap Modes](#swap-modes)
 - [Tooltip Type](#tooltip-type)
-- [Compact Preview NBT](#compact-preview-nbt)
+
+Server:
+- [Client Integration](#client-integration)
+- [Ender Chest Sync Type](#ender-chest-synchronization-type)
+
 ***
 
 ## Enable Preview
@@ -115,8 +122,8 @@ Table of contents:
 ## Colored Preview Window
 > ### Overview
 > __Type__: `boolean`  
-> __Default Value__: `true`
-> __JSON Name__: `main.coloredPreview`
+> __Default Value__: `true`  
+> __JSON Name__: `main.coloredPreview`  
 > __Added In__: `1.4.2`
 >
 > ### Description
@@ -128,7 +135,7 @@ Table of contents:
 > ### Overview
 > __Type__: `integer`  
 > __Default Value__: `9`  
-> __JSON Name__: `main.defaultMaxRowSize`
+> __JSON Name__: `main.defaultMaxRowSize`  
 > __Added In__ `1.4.4`
 >
 > ### Description
@@ -137,3 +144,44 @@ Table of contents:
 >
 > ## Values
 > Any integer greater than zero.
+***
+
+## Show Key Hints
+> ### Overview
+> __Type__: `boolean`  
+> __Default Value__: `true`  
+> __JSON Name__: `main.showKeyHints`  
+> __Added In__ `2.0.0`
+>
+> ### Description
+> Controls whether the key hint in tooltips is shown.  
+***
+
+## Client Integration
+> ### Overview
+> __Type__: `boolean`  
+> __Default Value__: `true`  
+> __JSON Name__: `server.clientIntegration`  
+> __Added In__ `2.0.0`
+>
+> ### Description
+> If on, the server will send extra preview information (i.e. ender chest content)
+> to clients that have the mod installed.  
+***
+
+## Ender Chest Synchronization Type
+> ### Overview
+> __Type__: `enum`  
+> __Default Value__: `Active`  
+> __JSON Name__: `server.enderChestSyncType`  
+> __Added In__ `2.0.0`
+>
+> ### Description
+> Controls the way the server synchronizes the ender chest preview infomation.
+>
+> ### Values
+> Value | JSON Value | Description
+> -|-|-
+> Active (_default_) | `"ACTIVE"` | Sends a packet to the owner each time the ender chest's contents are changed
+> Passive | `"PASSIVE"` | Clients must request an ender chest update each time they preview their ender chest
+> None | `"NONE"` | No synchonization, clients will not be able to preview ender chests
