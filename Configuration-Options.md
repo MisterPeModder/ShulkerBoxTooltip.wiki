@@ -7,6 +7,7 @@ Main:
 - [Lock Preview Window](#lock-preview-window)
 - [Loot Table Info Type](#loot-table-info-type)
 - [Maximum Row Size](#maximum-row-size)
+- [Server Integration](#server-integration)
 - [Show Key Hints](#show-key-hints)
 - [Swap Modes](#swap-modes)
 - [Tooltip Type](#tooltip-type)
@@ -155,6 +156,18 @@ Server:
 >
 > ### Description
 > Controls whether the key hint in tooltips is shown.  
+***
+
+## Server Integration
+> ### Overview
+> __Type__: `boolean`  
+> __Default Value__: `true`  
+> __JSON Name__: `main.serverIntegration`  
+> __Added In__ `2.0.1`
+>
+> ### Description
+> If on, the client will try to send packets to the server to allow for extra features such as ender chest previews.
+> Note: this only works with servers that have the mod installed and client integration enabled.
 ***
 
 ## Client Integration
