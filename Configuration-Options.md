@@ -10,6 +10,7 @@ Main:
 - [Server Integration](#server-integration)
 - [Show Key Hints](#show-key-hints)
 - [Swap Modes](#swap-modes)
+- [Theme](#theme)
 - [Tooltip Type](#tooltip-type)
 
 Server:
@@ -64,6 +65,24 @@ Server:
 > ### Description
 > If `true`, the preview window is always displayed when hovering a container
 > regardless of the `shift` key being pressed.
+***
+
+## Theme
+> ### Overview
+> __Type__: `enum`  
+> __Default Value__: `Auto`  
+> __JSON Name__: `main.theme`  
+> __Added In__: `2.2.0`  
+>
+> ### Description
+> Controls what theme to use when drawing the preview windows.
+>
+> ### Values
+> Value | JSON Value | Description
+> -|-|-
+> Auto (_default_) | `"AUTO"` | Uses the dark theme setting from LibGui if installed, light theme otherwise
+> Light | `"LIGHT"` | The default vanilla-style theme
+> Dark | `"DARK"` | A darker version of the vanilla style
 ***
 
 ## Tooltip Type
