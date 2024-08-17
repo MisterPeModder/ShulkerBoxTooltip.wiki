@@ -14,4 +14,4 @@ Welcome to the ShulkerBoxTooltip wiki!
 ## Configuration
 
 The mod is fully configurable to suit your needs.
-See the configuration screen in-game or the `shulkerboxtooltip.json5' file in the `config` directory of your Minecraft installation.
+See the configuration screen in-game or the `shulkerboxtooltip.json5` file in the `config` directory of your Minecraft installation.
