@@ -65,6 +65,11 @@ give @p minecraft:red_shulker_box[minecraft:container=[{slot:1,item:{id:cobblest
 <img src="https://github.com/user-attachments/assets/8d3cb156-6913-43e8-b375-49ac0bdaf53b" alt="red shulker box with rows of 3" width=500>
 </details>
 
+## `compact_max_row_size`
+
+Type: integer
+Description: The maximum number of slots per row in compact preview mode.
+
 ## `full_preview_available`
 
 Type: boolean  
