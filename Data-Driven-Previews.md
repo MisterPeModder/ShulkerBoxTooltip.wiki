@@ -14,7 +14,7 @@
 # Description
 
 ShulkerBoxTooltip supports overriding some properties of preview-able items (see the list below) using custom NBT data on a stack-by-stack basis.  
-Overrides are located in the `shulkerboxtooltip` compound tag or the `minecraft:custom_data` item component, you may create them using a command of the following format: 
+Overrides are located in the `shulkerboxtooltip` compound tag or the `minecraft:custom_data` item component, you may create them using a command of the following format:
 ```mcfunction
 give @s chest[minecraft:custom_data={shulkerboxtooltip:{}}]
 ```
@@ -25,8 +25,8 @@ Any of the following properties may be overridden. When omitted, falls back to t
 
 ## `should_display`
 
-Type: boolean  
-Description: Controls whether the preview window is allowed to display.
+**Type**: boolean  
+**Description**: Controls whether the preview window is allowed to display.
 <details>
 <summary>Example</summary>
 
@@ -39,8 +39,8 @@ give @p minecraft:shulker_box[minecraft:container=[{slot:2,item:{id:cobblestone,
 
 ## `inventory_max_size`
 
-Type: integer  
-Description: Limits the number of slots to display in the preview
+**Type**: integer  
+**Description**: Limits the number of slots to display in the preview
 <details>
 <summary>Example</summary>
 
@@ -53,8 +53,8 @@ give @p minecraft:barrel[minecraft:container=[{slot:1,item:{id:cobblestone,count
 
 ## `max_row_size`
 
-Type: integer  
-Description: The maximum number of slots per row in full preview mode.
+**Type**: integer  
+**Description**: The maximum number of slots per row in full preview mode.
 <details>
 <summary>Example</summary>
 
@@ -67,13 +67,14 @@ give @p minecraft:red_shulker_box[minecraft:container=[{slot:1,item:{id:cobblest
 
 ## `compact_max_row_size`
 
-Type: integer
-Description: The maximum number of slots per row in compact preview mode.
+**Type**: integer  
+**Description**: The maximum number of slots per row in compact preview mode.  
+**Added in version**: 5.2.0
 
 ## `full_preview_available`
 
-Type: boolean  
-Description: Controls whether the full preview window can be shown.
+**Type**: boolean  
+**Description**: Controls whether the full preview window can be shown.
 <details>
 <summary>Example</summary>
 
@@ -86,8 +87,8 @@ give @p minecraft:shulker_box[minecraft:container=[{slot:2,item:{id:cobblestone,
 
 ## `show_tooltip_hints`
 
-Type: boolean  
-Description: Whether to show hints like "Left Controls: lock tooltip" in the tooltip of the container.
+**Type**: boolean  
+**Description**: Whether to show hints like "Left Controls: lock tooltip" in the tooltip of the container.
 <details>
 <summary>Example</summary>
 
@@ -100,8 +101,8 @@ give @p minecraft:shulker_box[minecraft:container=[{slot:2,item:{id:cobblestone,
 
 ## `tooltip_hint_lang_key`
 
-Type: string  
-Description: The localization string to use for the "view contents" hint.
+**Type**: string  
+**Description**: The localization string to use for the "view contents" hint.
 <details>
 <summary>Examples</summary>
 
@@ -114,18 +115,18 @@ give @p minecraft:shulker_box[minecraft:container=[{slot:2,item:{id:cobblestone,
 
 ## `full_tooltip_hint_lang_key`
 
-Type: string  
-Description: The localization string to use for the "view full contents" hint.
+**Type**: string  
+**Description**: The localization string to use for the "view full contents" hint.
 
 ## `lock_tooltip_hint_lang_key`
 
-Type: string  
-Description: The localization string to use for the "lock tooltip" hint.
+**Type**: string  
+**Description**: The localization string to use for the "lock tooltip" hint.
 
 ## `window_color`
 
-Type: integer OR compound of format `{category: "mod:category_id", id: "color_key_id"}`  
-Description: Overrides the window color with a specific color code or a named color key.  Color keys are listed in the "Colors" tab of the mod's configuration screen.
+**Type**: integer OR compound of format `{category: "mod:category_id", id: "color_key_id"}`  
+**Description**: Overrides the window color with a specific color code or a named color key.  Color keys are listed in the "Colors" tab of the mod's configuration screen.
 <details>
 <summary>Examples</summary>
 
@@ -146,8 +147,8 @@ give @p minecraft:chest[minecraft:container=[{slot:2,item:{id:cobblestone,count:
 
 ## `texture`
 
-Type: string / resource location (format: `namespace:path/to/texture.png`)  
-Description: Use the specified texture for the preview window. Accepts any texture from vanilla, mods, and resource packs. Works best with textures similar to [shulker_box_tooltip.png](https://github.com/MisterPeModder/ShulkerBoxTooltip/blob/1.21.x/common/src/main/resources/assets/shulkerboxtooltip/textures/gui/shulker_box_tooltip.png)
+**Type**: string / resource location (format: `namespace:path/to/texture.png`)  
+**Description**: Use the specified texture for the preview window. Accepts any texture from vanilla, mods, and resource packs. Works best with textures similar to [shulker_box_tooltip.png](https://github.com/MisterPeModder/ShulkerBoxTooltip/blob/1.21.x/common/src/main/resources/assets/shulkerboxtooltip/textures/gui/shulker_box_tooltip.png)
 <details>
 <summary>Example</summary>
 
@@ -160,15 +161,15 @@ give @p minecraft:dispenser[minecraft:container=[{slot:2,item:{id:cobblestone,co
 
 ## `can_insert_items`
 
-Type: boolean  
-Description: Controls whether the player is allowed to insert items into the container by clicking with a stack.
+**Type**: boolean  
+**Description**: Controls whether the player is allowed to insert items into the container by clicking with a stack.
 
 **not yet implemented**
 
 ## `can_extract_items`
 
-Type: boolean  
-Description: Controls whether the player is allowed to extract items from the container by clicking.
+**Type**: boolean  
+**Description**: Controls whether the player is allowed to extract items from the container by clicking.
 
 **not yet implemented**
 
