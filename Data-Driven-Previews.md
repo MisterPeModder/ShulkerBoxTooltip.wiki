@@ -54,7 +54,8 @@ give @p minecraft:barrel[minecraft:container=[{slot:1,item:{id:cobblestone,count
 ## `active_slot_count`
 
 **Type**: integer  
-**Description**: The number of slots that are not disabled. Disabled slots will be grayed out.
+**Description**: The number of slots that are not disabled. Disabled slots will be grayed out.  
+**Added in version**: 5.4.0
 <details>
 <summary>Example</summary>
 
@@ -68,7 +69,8 @@ give @p minecraft:white_shulker_box[minecraft:container=[{slot:1,item:{id:cobble
 ## `selected_slot`
 
 **Type**: integer  
-**Description**: Index of the current selected slot. The name of the selected item will show above the tooltip.
+**Description**: Index of the current selected slot. The name of the selected item will show above the tooltip.  
+**Added in version**: 5.4.0
 <details>
 <summary>Example</summary>
 
