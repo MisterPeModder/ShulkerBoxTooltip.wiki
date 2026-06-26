@@ -51,6 +51,34 @@ give @p minecraft:barrel[minecraft:container=[{slot:1,item:{id:cobblestone,count
 <img src="https://github.com/user-attachments/assets/8ec70cbc-24b8-4046-b55a-de905f85a594" alt="barrel with two slots example" width=500>
 </details>
 
+## `active_slot_count`
+
+**Type**: integer  
+**Description**: The number of slots that are not disabled. Disabled slots will be grayed out.
+<details>
+<summary>Example</summary>
+
+Red shulker box with 3 active slots:
+```mcfunction
+give @p minecraft:white_shulker_box[minecraft:container=[{slot:1,item:{id:cobblestone,count:31}}],minecraft:custom_data={shulkerboxtooltip:{active_slot_count:3}}]
+```
+<img width="1114" height="571" alt="image" src="https://github.com/user-attachments/assets/106f5f89-9b09-4487-81f5-0c0b6fddd54f" />
+</details>
+
+## `selected_slot`
+
+**Type**: integer  
+**Description**: Index of the current selected slot. The name of the selected item will show above the tooltip.
+<details>
+<summary>Example</summary>
+
+Red shulker slot 1 (cobblestone stack) selected:
+```mcfunction
+give @p minecraft:red_shulker_box[minecraft:container=[{slot:1,item:{id:cobblestone,count:31}}],minecraft:custom_data={shulkerboxtooltip:{selected_slot:1}}]
+```
+<img width="964" height="693" alt="image" src="https://github.com/user-attachments/assets/f6c322c4-478d-43fb-b715-7add33003adb" />
+</details>
+
 ## `max_row_size`
 
 **Type**: integer  
